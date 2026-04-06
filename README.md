@@ -35,7 +35,7 @@ java -jar target/digital-signer-1.0.jar
 
 ## Team Members
 - Aditya Gupta
-- Alkesh Jaat
+- Alkesh Jat
 - Praanjal Garg
 - Piyush Aggarwal
 - Abhishek Das
